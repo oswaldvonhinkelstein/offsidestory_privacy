@@ -43,8 +43,9 @@ and may send diagnostic information to Google. This is governed by Google's priv
 
 ## What we collect
 
-Nothing. We run no servers for this game and receive no personal data, usage data, location, contacts or device
-identifiers from it.
+We run no servers for this game and receive no usage data, location, contacts or device identifiers from it. The Google
+Play Billing Library in the app sends purchase information and diagnostic data to Google so that purchases work. Google
+may show us order details, such as the product, date, price and order number.
 
 ## Children
 
