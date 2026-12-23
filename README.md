@@ -12,6 +12,10 @@ analytics, and it sends nothing about you to us.
 - **Saved games and settings** are stored in the app's own storage on your phone.
 - **Databases you import**, including ones you made yourself, are stored in the app's own storage on your phone. They
   are not sent to us or to other players.
+- **Automatic backups:** about once an hour while you play, the game copies your saved games to the folder
+  Documents/Offside Story/Backups on your phone (the last five of each save; on Android 7 to 9, a folder in the app's
+  own part of the phone's storage). If that folder is synced by a cloud service you use, that service handles the
+  copies under its own terms.
 - **Backup folder (optional):** if you choose a folder with Android's folder picker, copies of your saved games are
   written there. If that folder is synced by a cloud service you use, that service handles the copies under its own
   terms.
@@ -27,7 +31,8 @@ Everything the game stores stays on your phone until you delete it:
   database removes it from the phone.
 - Clearing the app's storage in Android's settings, or uninstalling the app, deletes everything the game keeps in its
   own storage.
-- Copies in a backup folder you chose stay there after that. Delete them yourself if you no longer want them.
+- The automatic backups in Documents/Offside Story, and copies in a backup folder you chose, stay there after that
+  (deleting a saved game in the game keeps its automatic backups). Delete them yourself if you no longer want them.
 - When you move to a new phone, Android's device-to-device transfer may copy the game's data to it.
 
 ## Purchases
